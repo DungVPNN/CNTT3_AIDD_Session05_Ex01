@@ -1,0 +1,87 @@
+[
+  {
+    "name": "QĐ2 - Không còn bảng",
+    "pass": true,
+    "detail": "số bảng: 0"
+  },
+  {
+    "name": "QĐ2 - Có thẻ lịch",
+    "pass": true,
+    "detail": "số thẻ: 2"
+  },
+  {
+    "name": "QĐ1 - Ngày \"Thứ Hai, 14/12\"",
+    "pass": true,
+    "detail": "[\"Thứ Hai, 14/12 · 09:00–10:00\",\"Thứ Ba, 15/12 · 14:00–15:30\"]"
+  },
+  {
+    "name": "QĐ1 - Ngày \"Thứ Ba, 15/12\"",
+    "pass": true,
+    "detail": "[\"Thứ Hai, 14/12 · 09:00–10:00\",\"Thứ Ba, 15/12 · 14:00–15:30\"]"
+  },
+  {
+    "name": "QĐ1 - Giờ \"09:00–10:00\"",
+    "pass": true,
+    "detail": "[\"Thứ Hai, 14/12 · 09:00–10:00\",\"Thứ Ba, 15/12 · 14:00–15:30\"]"
+  },
+  {
+    "name": "QĐ3 - Màu chính #b3121b",
+    "pass": true,
+    "detail": "rgb(179, 18, 27)"
+  },
+  {
+    "name": "QĐ3 - Nút bo góc 8px",
+    "pass": true,
+    "detail": "8px / 8px"
+  },
+  {
+    "name": "QĐ3 - Nút hủy không còn màu xanh",
+    "pass": true,
+    "detail": "rgb(255, 255, 255)"
+  },
+  {
+    "name": "QĐ4 - Hiện nút \"Chắc chắn hủy\" ngay trên thẻ",
+    "pass": true,
+    "detail": "visible: true"
+  },
+  {
+    "name": "QĐ4 - Có nút \"Giữ lại\"",
+    "pass": true,
+    "detail": "visible: true"
+  },
+  {
+    "name": "QĐ4 - Không dùng confirm()",
+    "pass": true,
+    "detail": "dialog: false"
+  },
+  {
+    "name": "QĐ4 - Lịch chưa bị hủy khi chưa xác nhận",
+    "pass": true,
+    "detail": "số thẻ: 2"
+  },
+  {
+    "name": "QĐ4 - \"Giữ lại\" đóng xác nhận",
+    "pass": true,
+    "detail": "không còn nút xác nhận"
+  },
+  {
+    "name": "QĐ4 - Bấm \"Chắc chắn hủy\" thì lịch biến mất",
+    "pass": true,
+    "detail": "số thẻ: 1"
+  },
+  {
+    "name": "QĐ5 - Có lời nhắn khi không còn lịch",
+    "pass": true,
+    "detail": "Bạn chưa có lịch đặt phòng nào.\n\nĐặt phòng"
+  },
+  {
+    "name": "QĐ5 - Có nút \"Đặt phòng\" trong trạng thái trống",
+    "pass": true,
+    "detail": "visible: true"
+  },
+  {
+    "name": "QĐ5 - Nút \"Đặt phòng\" mở màn đặt phòng",
+    "pass": true,
+    "detail": "Đặt phòng họp"
+  }
+]
