@@ -1,4 +1,4 @@
-# AIDD-k24 — Session 05 — Bài 01
+# CNTT3 — Session 05 — Bài 01
 
 **Màn hình:** Lịch của tôi (dự án `app`, bài `ex01`)
 **Nhiệm vụ:** Đối chiếu sản phẩm với 5 quyết định trong `app/docs/design-decisions.md`, giao agent sửa đúng chỗ lệch, bấm thử lại từng quyết định và chụp ảnh bằng chứng.
@@ -13,7 +13,7 @@
 ## Cấu trúc thư mục
 
 ```text
-AIDD-k24_AIDD_Session05_Ex01/
+CNTT3_AIDD_Session05_Ex01/
 ├─ app/                         # sản phẩm (React + Vite + API SQLite)
 │  ├─ docs/design-decisions.md  # 5 quyết định thiết kế của nhóm
 │  ├─ src/MyBookings.jsx        # màn Lịch của tôi đã sửa
